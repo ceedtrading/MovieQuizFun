@@ -1,0 +1,53 @@
+{
+  "Landing": {
+    "title": "MovieQuiz",
+    "subtitle": "Teszteld a tudásod a filmtörténelemről, színészekről és ikonikus filmekről",
+    "features": {
+      "categories": {
+        "title": "Több kategória",
+        "description": "Színészek, műfajok és klasszikusok"
+      },
+      "scoring": {
+        "title": "Pontozási rendszer",
+        "description": "Szerezz pontokat és kövesd a haladásod"
+      },
+      "interactive": {
+        "title": "Interaktív szórakozás",
+        "description": "Izgalmas kérdések és visszajelzések"
+      }
+    },
+    "competition": {
+      "title": "Csatlakozz a versenyhez!",
+      "description": "Hozz létre egy fiókot a pontszámaid mentéséhez, versenyezz a ranglistán, és kövesd a filmismereti haladásodat!",
+      "signUp": "Regisztráció ingyen",
+      "signIn": "Bejelentkezés",
+      "bullet1": "Értesítést kaphatsz az új kvízekről (opcionális)",
+      "bullet2": "Versenyezz a globális ranglistákon",
+      "bullet3": "Kövesd a filmismereti haladásodat"
+    }
+  },
+  "Quiz": {
+    "back": "Vissza",
+    "complete": "kész",
+    "questionOf": "{current}. kérdés az összesen {total}-ből",
+    "easy": "KÖNNYŰ",
+    "medium": "KÖZEPES",
+    "hard": "NEHÉZ",
+    "points": "{count} pont",
+    "next": "Következő",
+    "finish": "Befejezés"
+  },
+  "Auth": {
+    "login": "Bejelentkezés",
+    "signup": "Regisztráció",
+    "email": "E-mail cím",
+    "password": "Jelszó",
+    "username": "Felhasználónév",
+    "dontHaveAccount": "Nincs még fiókod? Regisztrálj ingyen!",
+    "alreadyHaveAccount": "Már van fiókod? Jelentkezz be!",
+    "submitLogin": "Bejelentkezés",
+    "submitSignup": "Regisztráció",
+    "errorMsg": "Sikertelen hitelesítés. Ellenőrizd a megadott adatokat.",
+    "successSignup": "Regisztráció sikeres! Most már bejelentkezhetsz."
+  }
+}

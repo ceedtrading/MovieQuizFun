@@ -1,0 +1,53 @@
+{
+  "Landing": {
+    "title": "MovieQuiz",
+    "subtitle": "Test your knowledge of cinema history, actors, and iconic films",
+    "features": {
+      "categories": {
+        "title": "Multiple Categories",
+        "description": "Actors, genres, and classics"
+      },
+      "scoring": {
+        "title": "Scoring System",
+        "description": "Earn points and track progress"
+      },
+      "interactive": {
+        "title": "Interactive Fun",
+        "description": "Engaging questions and feedback"
+      }
+    },
+    "competition": {
+      "title": "Join the Competition!",
+      "description": "Create an account to save your scores, compete on the leaderboard, and track your movie knowledge progress!",
+      "signUp": "Sign Up Free",
+      "signIn": "Sign In",
+      "bullet1": "Get notified about new quizzes (optional)",
+      "bullet2": "Compete on global leaderboards",
+      "bullet3": "Track your movie knowledge progress"
+    }
+  },
+  "Quiz": {
+    "back": "Back",
+    "complete": "Complete",
+    "questionOf": "Question {current} of {total}",
+    "easy": "EASY",
+    "medium": "MEDIUM",
+    "hard": "HARD",
+    "points": "{count} points",
+    "next": "Next",
+    "finish": "Finish"
+  },
+  "Auth": {
+    "login": "Sign In",
+    "signup": "Sign Up",
+    "email": "Email Address",
+    "password": "Password",
+    "username": "Username",
+    "dontHaveAccount": "Don't have an account? Sign up free!",
+    "alreadyHaveAccount": "Already have an account? Sign in!",
+    "submitLogin": "Sign In",
+    "submitSignup": "Sign Up",
+    "errorMsg": "Authentication failed. Please check your credentials.",
+    "successSignup": "Sign up successful! You can now log in."
+  }
+}
